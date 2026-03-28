@@ -1,0 +1,26 @@
+# Compiled Java classes
+out/
+*.class
+
+# SQLite database file
+*.db
+*.db-shm
+*.db-wal
+
+# SQLite JDBC driver (downloaded manually)
+lib/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
